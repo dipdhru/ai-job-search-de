@@ -16,7 +16,7 @@ replace them. Where this file and those files differ, this file wins for German 
 
 ## Lebenslauf (CV)
 
-- **Tabellarischer Lebenslauf:** reverse-chronological, two pages maximum. The stock 2-page moderncv template already fits.
+- **Tabellarischer Lebenslauf:** reverse-chronological, two pages maximum. Use the 2-page moderncv base for corporates and Mittelstand; startups and internships usually prefer one page (`cv/main_general_onepage.tex`).
 - **Section headings** (the `05-cv-templates.md` rule on translating headings applies): `Profil`, `Kernkompetenzen`, `Berufserfahrung`, `Ausbildung`, `Sprachkenntnisse`, `Publikationen`, `Auszeichnungen`, `Referenzen`, and `Auf Anfrage.` under References. Use `Weiterbildung` / `Zertifikate` for certifications and `IT-Kenntnisse` for software skills.
 - **Dates:** `MM/YYYY – MM/YYYY` or `seit MM/YYYY` for a current role. Avoid unexplained gaps longer than about three months. Give a one-line reason (Elternzeit, Weiterbildung, Jobsuche nach Standortschließung).
 - **Photo:** not required. The AGG (General Equal Treatment Act) discourages employers from asking for one, and many international employers prefer none. The template ships without one. Add one only if the candidate asks.

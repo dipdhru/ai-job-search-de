@@ -20,7 +20,7 @@ All CVs use the moderncv LaTeX package with the "banking" style and "blue" color
 cd cv && lualatex -interaction=nonstopmode main_<company>_<role>.tex
 ```
 
-Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. Any page count other than 2 is a failure that must be fixed before presenting to the user.
+Expected output: `Output written on main_<company>_<role>.pdf (N pages, ...)` where N is the target chosen under "Choosing CV length" below (1 or 2). Any other page count is a failure that must be fixed before presenting to the user.
 
 ## Document Structure
 
@@ -259,7 +259,7 @@ Related trap: a bullet whose text begins with a literal `[` must be braced - `\i
 After writing the CV and before presenting to the user, always compile and visually inspect the PDF. Iterate until the layout is clean. Workflow:
 
 1. Run `lualatex -interaction=nonstopmode main_<company>_<role>.tex`
-2. Check the output page count: must be exactly 2
+2. Check the output page count: must equal the chosen target (1 or 2)
 3. Read the PDF via the Read tool and visually inspect both pages
 4. Check for **orphaned entries**: a `\cventry` title line must never sit alone at the bottom of page 1 with its bullets on page 2
 
@@ -329,9 +329,24 @@ Two independent causes, both easy to avoid:
 
 **Cause 1 is mechanical in step 5d**: `python3 tools/verify_pdf.py cv/main_<company>_<role>.pdf --ascii-dates` scans the raw text layer for a year joined to a Unicode dash and exits 1 naming each hit with its code point (`U+2013 in 'Role Title 2016–2024'`). It deliberately reads the raw layer: the fold that lets `--contains "2016-2024"` match what the template renders maps that same en-dash back to `-`, so `--contains` can never see this. A year on either side of the dash is enough, so `Mar 2016 – Jul 2016` and `2016 – Present` are caught too; a numeric range with no year (`EUR 600k–1M`) is left alone. **Cause 2 stays a read-through check**: after extracting the text layer, confirm every experience entry shows a start *and* an end. Because both failures are silent and invisible in the PDF, the candidate otherwise discovers them only while filling in the application form.
 
-## Page Budget - Hard 2-Page Limit
+## Choosing CV length (1 or 2 pages)
 
-The CV **must** fit on exactly 2 pages when compiled. Use these content limits as a guide:
+Pick the target **before drafting**, from the posting, and state it in the fit assessment:
+
+| Target | When |
+|--------|------|
+| **1 page** | Startups and scale-ups (berlinstartupjobs and similar), founder's associate / chief-of-staff roles, internships, working-student roles, or any case where the real content does not fill two pages |
+| **2 pages** | Corporates, German Mittelstand, public sector, and roles where HR expects a full *tabellarischer Lebenslauf* |
+
+Rules that apply to both:
+
+- **Never pad to reach 2 pages.** A thin second page reads worse than a full single page. If a 2-page target ends early on page 2 after restoring every relevant cut item, switch to 1 page.
+- **Never 3 pages.**
+- **1-page base:** `cv/main_general_onepage.tex` is the condensed reference (3-line skills, 4 bullets on the main role, one-line older roles, 2 projects, no References section). Start a 1-page tailored CV from it rather than from the 2-page base.
+
+## Page Budget - 2-Page CV
+
+A 2-page CV **must** fit on exactly 2 pages when compiled. Use these content limits as a guide:
 
 | Section | Max budget |
 |---------|-----------|
@@ -344,6 +359,21 @@ The CV **must** fit on exactly 2 pages when compiled. Use these content limits a
 | Publications | 2-3 entries |
 | Awards | 3 entries, single line each |
 | References | "Available upon request." (single line) |
+
+## Page Budget - 1-Page CV
+
+| Section | Max budget |
+|---------|-----------|
+| Profile statement | 2-3 lines |
+| Skills | 3 items, 1-2 lines each |
+| Most recent / main role | 4 bullets |
+| Other roles | 1 line of text, or title/company/dates only |
+| Projects | 2, two lines each |
+| Education | 2 entries, thesis as one 2-line sentence |
+| Languages & extras | 2 single lines |
+| References | omit |
+
+Near-miss overflow (one trailing line on page 2): `\enlargethispage{2\baselineskip}` before the last section, as for 2-page CVs.
 
 **If in doubt, cut rather than squeeze.** Reducing `\vspace` or geometry scale to force-fit content makes the CV look cramped.
 
