@@ -22,7 +22,8 @@ German market (this fork): `arbeitsagentur-search` and `arbeitnow-search` run as
 - **stepstone.de** - largest commercial board: `site:stepstone.de/stellenangebote "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]`
 - **de.indeed.com** - `site:de.indeed.com "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]`
 - **xing.com/jobs** - DACH professional network: `site:xing.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]`
-- **get-in-it.de** / **berlinstartupjobs.com** - IT graduates / Berlin startups (optional)
+- **berlinstartupjobs.com** - Berlin start-ups; has a CLI since 2026-11-30 (`berlinstartupjobs-search`). Search it with short keywords (`-q data`, `-q founder`, `-q analyst`) and `-c Internships`, plus `--jobage 14`. Use `site:berlinstartupjobs.com` WebSearch only if the CLI fails
+- **get-in-it.de** - IT graduates (optional)
 - **service.bund.de** / **interamt.de** - public-sector roles (optional)
 
 Search German titles as well as English ones (e.g. "Softwareentwickler" alongside "Software Engineer", "Datenanalyst" alongside "Data Analyst").
@@ -76,18 +77,53 @@ site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
 site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
 ```
 
+### This candidate: Founder's Associate / start-up generalist (added 2026-11-30)
+
+Start-up roles that sit next to the founders and lean heavily on analytics. These are titled differently from company to company, so search all the variants. They are mostly posted by Berlin start-ups and scale-ups, and mostly in English.
+
+Title variants for portal CLIs (`--query` / `--key` per each portal's SKILL.md):
+- Founder's Associate, Founders Associate, Founder Associate
+- Associate to the Founders, Associate to the CEO
+- Chief of Staff (junior or associate level only), Strategy & Operations Associate, BizOps Associate, Business Operations Associate
+- Venture Builder / Venture Development Associate
+
+```
+site:berlinstartupjobs.com "founder's associate" OR "founders associate"
+site:linkedin.com/jobs "founder's associate" Berlin
+site:stepstone.de/stellenangebote "founders associate"
+site:xing.com/jobs "founder's associate" OR "associate to the founders"
+```
+
+### This candidate: Internships, graduate-level only (added 2026-11-30)
+
+The candidate will consider internships for the right role (see `04-job-evaluation.md`, Internships). Search data, analytics, AI and founder's-office internships:
+- Data Analyst Intern, Data Science Intern, AI / ML Intern, Business Intelligence Intern, Analytics Intern
+- Founder's Associate Intern, Strategy / BizOps Intern
+- German titles: Praktikum Data Analytics, Praktikant Data Science, Praktikum Business Intelligence
+
+```
+site:linkedin.com/jobs "data analyst intern" OR "data science intern" Germany
+site:berlinstartupjobs.com intern data OR analytics
+site:stepstone.de/stellenangebote "Praktikum" "Data Analytics" OR "Data Science"
+```
+
+**Skip at scrape time** (store as `skipped`, fit `low`): postings that require current university enrolment. That means **Werkstudent / working student** roles and **Pflichtpraktikum** (mandatory internships), or ads saying "eingeschriebene/r Student/in", "enrolled student" or "Immatrikulationsbescheinigung". The candidate graduated in Nov 2025 and is not enrolled, so these are ineligible. Keep voluntary internships, "graduate internships" and any internship whose ad says nothing about enrolment.
+
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+The candidate is based in Berlin and open to **any location in Germany**, including relocation within Germany (confirmed 2026-11-17). Acceptable areas:
+- Berlin (preferred when two roles are otherwise equal)
+- Any other city in Germany
+- Remote roles with a German employer or a Germany-wide remote setup
+- Outside Germany: not stated; keep but flag for the user
+
+Search Germany-wide: use `--country DE` / no city filter where a portal supports it, alongside the Berlin queries.
 
 ## Language Filter
 
 Your working languages and levels are in CLAUDE.md's Languages table. When filtering scraped results, apply `04-job-evaluation.md`'s Language Gate: a posting requiring a language you haven't declared at all is excluded; a posting requiring a higher level than you declared in a language you do work in is not excluded, flag it clearly instead (see `job-scraper/SKILL.md`'s Step 3 "Quick Fit Assessment" for how the flag surfaces in `/scrape` output). Postings simply *written* in a language you don't work in, that don't require it on the job, are fine.
+
+**This candidate (set 2026-11-17):** match German as **A2** (see `04-job-evaluation.md`, Candidate-specific German rule). Prefer English-language postings: run English job titles first (Data Analyst, Product Analyst, BI Analyst, Business Analyst, plus the Founder's Associate and graduate-internship titles listed above) and treat German-only ads, or ads asking for German above A2, as low priority. In the `/scrape` table, mark them ⚠ German above A2.
 
 ## Date Filter
 

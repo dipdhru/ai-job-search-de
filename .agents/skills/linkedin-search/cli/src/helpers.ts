@@ -64,6 +64,22 @@ export interface JobDetail extends JobCard {
   jobFunction: string | null
   industries: string | null
   isActive: boolean
+  /** Applicant count from the top card: "Over 200" -> 201, "Be among the first 25" -> 0, absent -> null. */
+  applicants: number | null
+  /** The caption as shown, e.g. "192 applicants". */
+  applicantsText: string | null
+}
+
+/** Parse LinkedIn's num-applicants caption into a comparable number. */
+export function parseApplicants(caption: string | null): number | null {
+  if (!caption) return null
+  const c = caption.replace(/,/g, "").toLowerCase()
+  const n = c.match(/(\d+)/)
+  if (!n) return null
+  const v = parseInt(n[1], 10)
+  if (/among the first/.test(c)) return 0
+  if (/over|more than/.test(c)) return v + 1
+  return v
 }
 
 /**
@@ -332,6 +348,13 @@ export function parseJobDetail(html: string, id: string): JobDetail {
   const topcard = descStart === -1 ? html : html.slice(0, descStart)
   const isActive = !/closed-job__flavor|no longer accepting applications/i.test(topcard)
 
+  // Applicant count, also scoped to the top card (verified against live guest
+  // pages 2026-11-20: <span class="num-applicants__caption ...">192 applicants</span>,
+  // "Over 200 applicants", "Be among the first 25 applicants").
+  const appMatch = topcard.match(/class="num-applicants__caption[^"]*"[^>]*>([\s\S]*?)<\//i)
+  const applicantsText = appMatch ? clean(appMatch[1]) || null : null
+  const applicants = parseApplicants(applicantsText)
+
   return {
     id,
     title: title ? clean(title) : "(untitled)",
@@ -346,6 +369,8 @@ export function parseJobDetail(html: string, id: string): JobDetail {
     jobFunction: criteria["job function"] ?? null,
     industries: criteria["industries"] ?? null,
     isActive,
+    applicants,
+    applicantsText,
   }
 }
 

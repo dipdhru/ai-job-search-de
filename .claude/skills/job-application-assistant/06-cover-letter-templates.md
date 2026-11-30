@@ -71,12 +71,13 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 \rfoot{Page \thepage \hspace{0pt}}
 \thispagestyle{empty}
 \renewcommand{\headrulewidth}{0pt}
+\hypersetup{pdfauthor={Dipanshu Singh}, pdftitle={Dipanshu Singh - Cover Letter}}
 \begin{document}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %     TITLE NAME
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\namesection{}{\Huge{[YOUR_NAME]}}{  \href{mailto:[YOUR_EMAIL]}{[YOUR_EMAIL]} | [YOUR_PHONE] |  \urlstyle{same}\href{[YOUR_LINKEDIN_URL]}{LinkedIn}
+\namesection{}{\Huge{Dipanshu Singh}}{ Berlin, Germany | \href{mailto:dipdhrusingh@gmail.com}{dipdhrusingh@gmail.com} | +49 176 25846714 |  \urlstyle{same}\href{https://www.linkedin.com/in/dipanshu-s-b94384174}{LinkedIn} | \href{https://github.com/dipdhru}{GitHub}
 }
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -108,10 +109,53 @@ The font wrapper is mandatory — if you just move `\begin{itemize}` outside `\l
 % doubled break triggers "! LaTeX Error: There's no line here to end."
 \closing{Kind regards,}
 
-\signature{[YOUR_NAME]}
+\signature{Dipanshu Singh}
 \end{flushright}
 \end{document}
 ```
+
+## Alternative Template: Question-Header Prose (candidate's own voice)
+
+Extracted by `/setup` Path A from 4 past letters (femtasy, HOLY x3, Oct 2026). This is the candidate's preferred structure: three bold question lead-ins, plain prose, no bullet list. It avoids the itemize pitfall entirely. Keep the 250-300 word budget and the one-page limit. See `03-writing-style.md` "Patterns Observed in Past Applications" for what goes in each block.
+
+Raleway-Medium, the `\lettercontent` face, has no bold variant, so `\textbf` renders in regular weight. Define this in the preamble (after `\renewcommand{\headrulewidth}{0pt}`) and use `\qhead{...}` for the bold lead-ins:
+
+```latex
+\newcommand{\qhead}[1]{{\fontspec[Path = OpenFonts/fonts/raleway/]{Raleway-Bold}#1}}
+```
+
+```latex
+\currentdate{\today}
+\lettercontent{\qhead{Application: [Role] (m/f/d)}}
+
+\lettercontent{Dear [Company] Team,}
+
+\lettercontent{\qhead{Why me?} [Working motto in one or two sentences, varied per company. Then the one
+thing about this role that matches how he works, tied to the company's situation.]}
+
+\lettercontent{\qhead{How have I done it before?} [One concrete story from Assistive that fits the
+role's core task: what was asked, how he scoped it, what he built, the measured outcome. The
+falling-clicks client story is the default initiative example. Optional second paragraph: the AI/RAG
+work, tied to the role's automation needs.]}
+
+\lettercontent{\qhead{What do I bring?} [Tools that match the posting, quantified results (25+
+dashboards, 70\% less manual reporting, 10\% QoQ adoption, 20\% less churn, 15\% revenue uplift), Ma'Loa
+Berlin operations work, MSc from Gisma University, English fluent and German B1.1.]}
+
+\lettercontent{[Optional honest-gap paragraph: "I want to be honest: I have not worked with X yet..."
+followed by the fast-learning proof. Only when a core requirement is missing.]}
+
+\lettercontent{I would be glad to [specific offer tied to the role], even in a short call. Thank you for
+reading my application.}
+
+\begin{flushright}
+\closing{Kind regards,}
+
+\signature{Dipanshu Singh}
+\end{flushright}
+```
+
+For a German-language posting, keep the same three-part logic but follow `10-german-market.md` for the date line, Betreff, salutation and "Mit freundlichen Grüßen".
 
 ## Key Commands Reference
 

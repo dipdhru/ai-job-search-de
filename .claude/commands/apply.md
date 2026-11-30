@@ -230,7 +230,22 @@ Once the reviewer agent returns its feedback:
    Use Edit for targeted changes; only re-read a file if an edit fails because the surrounding text has shifted.
 3. Do NOT incorporate any suggestion that would fabricate skills or experience. If a posting requirement is a genuine gap, acknowledge it honestly and frame adjacent experience instead.
 
-After all edits are applied, the two files on disk are the final drafts.
+After all edits are applied, run Step 4b on both files.
+
+---
+
+## Step 4b: DRAFTER - Humanizer Pass (MANDATORY)
+
+Read `.claude/skills/humanizer/SKILL.md` once and run it in **embedded mode** over the prose of both drafts: the CV profile statement, competency descriptions and experience/project bullets, and every cover letter paragraph. Apply the same pass to any application-form fields drafted later in Step 6.
+
+Rules that adapt the skill to this workflow:
+- **Voice sample:** the candidate's own past cover letters, summarised in `03-writing-style.md` under "Patterns Observed in Past Applications", are the writing sample. Per the skill's Voice section, the sample wins over a pattern: keep the candidate's bold question lead-ins ("Why me?" and the others), the honest-gap paragraph and the closing formula even though §19 and §2 would otherwise flag them.
+- **Document conventions win over formatting patterns:** CV bold competency labels, section headings and the letter's subject line are format, not decoration. Leave them for §19 and §20.
+- **Facts are frozen:** change wording only. Every name, title, date, number, metric, tool and claim must survive the pass unchanged, and nothing new may be added. After the pass, re-check the drafts against the Step 2 grounding sources; a changed or dropped fact is an error to revert.
+- **LaTeX is code:** never touch commands, environments, escapes (`\%`, `\&`) or link targets. Edit text inside them only.
+- **Never add `~` for "about":** in LaTeX it is a non-breaking space and renders as a gap. Write "about".
+
+Apply the rewrite with Edit, then the two files on disk are the final drafts.
 
 ---
 

@@ -59,7 +59,8 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Dipanshu Singh - CV},
+    pdfauthor={Dipanshu Singh},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -69,13 +70,13 @@ Expected output: `Output written on main_<company>_<role>.pdf (2 pages, ...)`. A
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
+\name{Dipanshu}{Singh}
 % If you have no address to list, DELETE this whole line. \address{}{}{} fails
 % with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
-\extrainfo{\href{[YOUR_LINKEDIN_URL]}{LinkedIn}, \href{[YOUR_GITHUB_URL]}{GitHub}}
+\address{Berlin, Germany}{}{}
+\phone[mobile]{+49 176 25846714}
+\email{dipdhrusingh@gmail.com}
+\extrainfo{\href{https://www.linkedin.com/in/dipanshu-s-b94384174}{linkedin.com/in/dipanshu-s-b94384174}, \href{https://github.com/dipdhru}{github.com/dipdhru}}
 
 \begin{document}
 \makecvtitle
@@ -136,12 +137,26 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 
 **Create 2-3 profile statement templates for your main role types:**
 
-<!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+<!-- Populated by /setup Path A from the candidate's role-specific CVs, with every claim checked
+against 01-candidate-profile.md. Corrections applied: "3+ years of enterprise experience" became
+"nearly three years" (Assistive ran Oct 2021 - Jul 2024); "Analytics Engineer with 3+ years" no longer
+presents a title he did not hold; "production churn model" dropped (the model was not deployed). -->
+**For Data Analyst / BI roles:**
+> Data Analyst with nearly three years of enterprise SaaS analytics at Assistive, turning product usage data for 25+ enterprise clients (Acer, Apple, Godrej, Reliance) into decisions that moved adoption up 10% quarter-on-quarter and supported a 15% quarterly revenue uplift. Strong in SQL, Python and BI dashboards (Qlik Sense, Power BI, Tableau), with automated reporting that cut manual effort by 70%. MSc in Data Science, AI and Digital Business from Gisma University, Berlin.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Product Analyst roles:**
+> Product Analyst with nearly three years driving SaaS product decisions through data: cohort analysis, behavioral segmentation and feature-usage insights across 100K+ monthly active users, contributing to 10% quarter-on-quarter adoption growth, a 20% reduction in churn and a 15% quarterly revenue uplift. Used to turning product data into clear recommendations for product and leadership teams. MSc in Data Science, AI and Digital Business (Gisma University, Berlin).
+
+**For Data Scientist / ML roles:**
+> Data scientist with an MSc in Data Science, AI and Digital Business (Gisma University, Berlin) and hands-on work across the ML lifecycle: churn prediction from usage patterns, LSTM forecasting (R² 0.93), NLP clustering and topic modeling, and a RAG system with LLaMA evaluated with RAGAs. Nearly three years of applied analytics at a B2B SaaS company translating model outputs into business decisions. Master's thesis on a bimodal transformer combining ICU vitals and clinical notes.
+
+**For Analytics Engineer / data-pipeline roles:**
+> Data professional with nearly three years building automated reporting pipelines and BI infrastructure for an enterprise SaaS product. Cut manual reporting time by 70% with Qlik NPrinting, worked with engineering on tracking events, data quality and ETL pipelines across 100K+ monthly active users, and helped migrate reporting from Qlik Sense to Amazon S3 and Power BI with query-level validation. Skilled in SQL, Python and data validation.
+
+**For Commercial / Operations Analyst and Founder's Associate roles:**
+> Structured analyst with nearly three years of enterprise SaaS experience turning field-force, sales and usage data into decision-ready insights for C-level stakeholders, plus operations analytics in Berlin (staffing and peak-hour demand at Ma'Loa Franchise). Coordinates work across product, engineering and client teams and follows projects through to delivery. MSc in Data Science, AI and Digital Business (Gisma University, Berlin).
+
+**Experience entry for Assistive:** always show the official title from the experience certificate, e.g. `\cventry{Oct 2021 - Jul 2024}{Associate Manager - Customer Success (Analytics \& BI)}{Assistive (1Systems SaaS Pvt. Ltd.)}{Gurugram, India}{}{...}`. Do not show the MSc grade (candidate's choice).
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

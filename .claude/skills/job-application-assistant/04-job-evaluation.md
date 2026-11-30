@@ -28,6 +28,9 @@ Read the posting's eligibility / work rights / "who can apply" section **verbati
 
 If the candidate's permit also constrains *hours* or *start date* (a student visa with a term-time cap, a permit that begins on graduation), record that as a second gate under this section during `/setup`, with the specific dates. Do not merge it with the eligibility question above — they fail for different reasons and need different answers.
 
+### Candidate's permit (recorded 2026-11-17)
+German residence permit under §20 AufenthG (job search after studies), valid until 27.05.2027. Germany roles: proceed; a posting that requires "valid work permit for Germany" is met (note it as a positive). A posting that requires EU citizenship, permanent residence or a security clearance: FAIL. Roles outside Germany: FLAG, because they need that country's own permit. When the posting offers visa support, say so as a plus. A start date after 27.05.2027, or a fixed-term contract, is worth flagging: the job offer must lead to a converted permit before the current one expires.
+
 A role that fails this gate is not scored and not drafted. Everything below applies only to roles that pass it.
 
 ## Language Gate — run before scoring
@@ -46,6 +49,13 @@ Judge the level comparison the same way you judge everything else in this framew
 
 **Worked example:** a candidate whose Languages table lists Spanish (Native) and English (B1/B2). A posting requiring "fluent Russian" → **FAIL**, Russian isn't declared at all. A posting requiring "fluent English" → **FLAG**, English is declared but "fluent" plausibly exceeds B1/B2 — score and draft the application, but tell the candidate this posting's bar may be a stretch and let them decide. A posting requiring "conversational English" or unspecified English → **PASS**, B1/B2 clears a "conversational" bar cleanly.
 
+### Candidate-specific German rule (set 2026-11-17)
+The candidate's CVs say German B1.1, but he asked to be matched as **A2**: he is not yet confident working in German. Apply the gate with A2 as his German level:
+- Posting needs no German, or German at A2 / "basic" / "a plus" / "nice to have": **PASS**.
+- Posting asks for German at B1 or above, or "gut", "sehr gut", "fließend", "verhandlungssicher", "fluent", "C1", "C2", "native": **FLAG**, and say in the report that this is above his chosen A2 level.
+- Posting is **written entirely in German and states no level**: **FLAG** (German at work is very likely). Do not treat silence as PASS for this candidate.
+- English-language postings at international teams are his best fit; say so when one comes up.
+
 ## Scoring Dimensions
 
 Evaluate each job posting against these five dimensions:
@@ -60,9 +70,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** SQL (PostgreSQL), Python for analysis (Pandas, NumPy), BI dashboards (Qlik Sense, Qlik NPrinting), product analytics (cohort, funnel, churn, KPI tracking, behavioral segmentation), reporting automation, stakeholder reporting to C-level
+**Moderate match areas:** ML/NLP (scikit-learn, XGBoost/LightGBM, LSTM, BERT, SentenceTransformer, BERTopic; MSc and project level), RAG/LLMs (LLaMA, RAGAs; project level), Power BI (migration project), Tableau, Excel, Streamlit, ETL and data validation
+**Weak match areas:** A/B testing and experiment design (no real tests run, confirmed by the candidate), dbt, Odoo/ERP, WMS, PIM (named as gaps by the candidate in past letters); Airflow, Spark, cloud data warehouses (Snowflake/BigQuery), production MLOps (not found in any document); LangGraph, Metabase, Looker Studio (currently learning, nothing deployed); LangChain is project-level only (Medical RAG Chatbot), moderate at best; German at C1 or above (candidate is B1.1)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +84,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** B2B SaaS product and customer analytics, BI and reporting (nearly 3 years at Assistive), customer success and client-facing analytics, field-force / sales data (FMCG, retail, merchandising clients)
+**Moderate:** Data science and ML (MSc plus 5 independent projects, no production ML), operations analytics (Ma'Loa working student, Flipkart and Applied Techno internships), commercial analytics
+**Entry-level:** ML engineering / MLOps, analytics engineering on a modern stack (dbt, Airflow), research roles (MSc thesis only), ERP / operations systems
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -91,9 +101,9 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
+- Anywhere in Germany (Berlin or any other German city, including relocation within Germany): PASS. The candidate is open to all locations in Germany (confirmed 2026-11-17)
+- Remote with occasional office, employer based in Germany: PASS
+- Requires relocation outside Germany: FLAG (not stated by the candidate; ask before drafting)
 - Frequent international travel: FLAG (discuss with user)
 
 ### 5. Career Alignment & Motivation (0-100)
@@ -270,3 +280,13 @@ Before writing the application, consider whether the candidate should call the c
 - The call's purpose is **gathering information**, not delivering a pitch
 - Take notes - use what you learn to tailor the application
 - Reference the conversation naturally in the cover letter ("After speaking with [name], I was especially drawn to...")
+
+## Calibration from Past Applications
+<!-- Added by /setup Path A. No job_posting.md or outcome.md files exist yet, so there is no
+outcome signal. Record results with /outcome and re-run /setup to calibrate. -->
+
+- **Role types targeted so far (Oct 2026, 4 applications, outcomes unknown):** Data Analyst (femtasy), Commercial Analyst, (Jr.) Operations Systems Analyst and Founder's Associate Intern (all HOLY Softdrinks, Berlin). Berlin start-up and scale-up employers, English-language applications.
+- **Internships:** the HOLY Founder's Associate application shows the candidate will consider internships for the right role, so do not auto-exclude Praktikum postings for this candidate. Added 2026-11-30 at the candidate's request: search Founder's Associate and graduate-internship roles on purpose (see `job-scraper/search-queries.md`). Scoring rules for these:
+  - **Enrolment required = FAIL.** Werkstudent roles, Pflichtpraktikum and ads requiring proof of enrolment are ineligible, because the candidate graduated in Nov 2025.
+  - **Internships: flag for the permit.** An internship is fixed-term and usually low-paid, so it is unlikely to count as the qualifying job offer that converts the §20 permit (valid to 27.05.2027) into a work permit or Blue Card. Flag this on every internship and lower Career Alignment for it. Raise it again when the internship would end close to 27.05.2027, or ends with no stated path to a permanent role. The candidate should check conversion rules with the Ausländerbehörde, and nothing here is legal advice.
+  - **Founder's Associate roles:** score Behavioral and Career generously when the role is analytics-heavy (KPI dashboards, SQL, board reporting). They are permanent more often than internships, so the permit flag applies only when the ad says "intern" or names a fixed term.

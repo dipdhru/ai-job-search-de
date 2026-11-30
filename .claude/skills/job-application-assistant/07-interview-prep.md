@@ -111,3 +111,96 @@ When the user asks for interview practice:
 5. End with a tough question or curveball
 6. After each answer, give brief feedback: what worked, what to sharpen
 7. Suggest which STAR example would work best for each question
+
+## STAR Candidates (Complete Manually)
+<!-- Added by /setup Path A. Stubs only: fill in the S/T/A/R details yourself before using them. -->
+
+### 20% churn reduction from usage-pattern analysis
+**Source:** CV / cover letters - Assistive
+**What happened:** Flagged at-risk enterprise clients with churn models and usage-pattern analysis, contributing to a 20% reduction in customer churn (the model was analytical, not deployed to production).
+**Why it matters:** "Tell me about an analysis that changed a business outcome", "How do you measure impact?", churn/retention questions in product analytics interviews. Expect "how did you attribute the 20%?"
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Falling portal clicks: from report to client meeting
+**Source:** Cover letters (femtasy, HOLY Commercial Analyst) - Assistive
+**What happened:** Noticed a client's portal usage falling, set up a meeting to find out why adoption was dropping, and proposed a solution instead of just reporting the number.
+**Why it matters:** "Tell me about a time you took initiative", "How do you work with stakeholders?", "Describe a time data led to action."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Automating client reporting with Qlik NPrinting (-70% manual effort)
+**Source:** CV / cover letters - Assistive
+**What happened:** Replaced hand-built client reports with scheduled Qlik NPrinting generation and email distribution, cutting manual reporting time by 70%.
+**Why it matters:** "Tell me about a process you improved", "Challenge to 'we've always done it this way'", efficiency and automation questions.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Learning Qlik Sense in a month when the team was short on analysts
+**Source:** Experience certificate (Sachin Bhatt) / cover letters - Assistive
+**What happened:** Taught himself Qlik Sense and advanced Excel in about a month and handled client dashboard requests alone, which the certificate says significantly reduced the Data Engineering team's effort.
+**Why it matters:** "How do you learn a new tool?", "You don't have experience with X" (the bridge for dbt, ERP, Metabase gaps), "Tell me about a time you stepped up."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Qlik Sense to Amazon S3 + Power BI migration
+**Source:** Cover letters (femtasy, HOLY Founder's Associate) - Assistive
+**What happened:** Key member of the reporting migration team; reviewed the queries behind every dashboard so clients saw the same numbers after the switch.
+**Why it matters:** "How do you make sure numbers are trustworthy?", data quality and validation questions, "Tell me about a complex project with many stakeholders."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### 30+ enterprise implementations as single point of contact
+**Source:** Experience certificate / LinkedIn - Assistive
+**What happened:** Single point of contact for 30+ enterprise implementations (Acer, Apple, Godrej, Reliance); pitched the product, trained end users in the field, created new use cases.
+**Why it matters:** "How do you manage multiple stakeholders/projects?", "Tell me about a difficult client", customer-facing and Founder's Associate roles.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Toastmasters: Logistics Manager to President
+**Source:** Cover letter (HOLY Founder's Associate) / CV - StepUp Toastmasters Club Dwarka
+**What happened:** Built Excel reports to track the club's key metrics; as VP Education met the 8 annual goals in under 6 months, as VP Membership added 30 members, as President led the club to Distinguished status within 6 months.
+**Why it matters:** "Tell me about a time you led without formal authority", "Leadership example", "Set and hit a goal."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### RAG system with an automated evaluation harness
+**Source:** CV - independent project
+**What happened:** Built a RAG pipeline with LLaMA and evaluated retrieval (Precision, Recall, MRR) and generation (ROUGE, BLEU, BERT Score) with the RAGAs framework.
+**Why it matters:** "How do you evaluate a model?", LLM/GenAI questions, "Walk me through a technical project end to end."
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Sharing an analytical framework in a virtual-team exercise
+**Source:** Reference letter (Dr Markus Markert) - Gisma MSc
+**What happened:** In a group exercise on delivering constructive criticism in virtual teams, shared his own preparation and analytical framework with the team, contributing significantly to its success.
+**Why it matters:** "How do you work in a team?", "How do you give feedback?", remote/hybrid collaboration questions.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:

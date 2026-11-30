@@ -67,6 +67,7 @@ export async function runDetail(opts: DetailOpts): Promise<number> {
         job.jobFunction ? `Function: ${job.jobFunction}` : "",
         job.industries ? `Industries: ${job.industries}` : "",
         `Status: ${job.isActive ? "ACTIVE" : "CLOSED / EXPIRED"}`,
+        job.applicantsText ? `Applicants: ${job.applicantsText}` : "",
         "",
         job.description || "(no description)",
         "",

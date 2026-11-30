@@ -108,3 +108,16 @@ The cover letter is **not a CV repetition**. It should be forward-looking:
 - Default to the language of the job posting
 - Cover letters in the posting's language should feel natural, not translated
 - Slightly warmer, more personal tone may be acceptable in some languages
+
+## Patterns Observed in Past Applications
+<!-- Extracted by /setup Path A from 4 cover letters (femtasy Data Analyst; HOLY Commercial Analyst,
+Founder's Associate Intern, Operations Systems Analyst; Oct 2026). Observations, not rules: the
+Critical Rules above still win when they conflict. -->
+
+- **Three bold question headers, plain prose.** All 4 letters use **Why me?** / **How have I done it before?** / **What do I bring?** as inline bold lead-ins, then a forward-looking closing paragraph. No bullet lists. This is the candidate's own voice, so prefer it over the bullet template in `06-cover-letter-templates.md` unless the posting calls for something else.
+- **Honest-gap paragraph.** 2 of 4 letters name a core gap directly ("I want to be honest: I have not built or maintained dbt models yet" / "...not worked with Odoo, WMS or PIM systems") and bridge it with proof of fast learning (learned Qlik Sense and advanced Excel in one month when the team needed it). Use this when a key requirement is missing, never more than one per letter.
+- **Initiative story.** 2 of 4 letters tell the same short story: noticed falling portal clicks, did not just report it, met the client to find out why, then proposed a fix. It is the go-to example of ownership.
+- **Recurring motto, use once per company.** All 4 letters open "Why me?" with a variant of "I roll up my sleeves, learn quickly... even if I don't know something yet, I know how to find out." The three HOLY letters went to one company with nearly the same opening. When several applications go to the same employer, vary the opener or use the motto in only one of them. Watch "roll up my sleeves", which sits close to the cliches banned in rule 2.
+- **AI paragraph.** 3 of 4 letters include a short paragraph on building with AI (RAG with LLaMA evaluated with RAGAs, NLP analysis of 1000+ job descriptions) tied to the role's automation needs.
+- **Fixed frame.** Subject line `Application: <Role> (m/f/d)`, salutation `Dear <Company> Team,`, a closing offer to talk "even in a short call", then "Thank you for reading my application." and "Kind regards, Dipanshu Singh".
+- **Facts to update when reusing old letters:** they say "A2 German" (now B1.1) and "three years at Assistive" (Oct 2021 - Jul 2024 is nearly three years). One letter mentions a MAT Digital internship, which the candidate has asked never to use.

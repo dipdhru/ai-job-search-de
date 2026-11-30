@@ -20,14 +20,17 @@ framework_version: 1.0.0
 | [DRIVE_4] | [LEVEL] | [DESCRIPTION] |
 
 ## Strongest Behaviors
-- **[BEHAVIOR_1]:** [DESCRIPTION]
-- **[BEHAVIOR_2]:** [DESCRIPTION]
-- **[BEHAVIOR_3]:** [DESCRIPTION]
+- **Self-directed learner:** picks up a new tool when the team needs it and delivers with it alone. "He learned Qlik Sense BI tool and deployed dashboards on his own, which significantly reduced the efforts of our Data Engineering team." *[Inferred from Reference letter (Sachin Bhatt, 1Systems SaaS) - review before relying on this]*
+- **Shares knowledge with the team:** during a group exercise "he shared his own preparation and analytical framework with his team, contributing significantly to the group's success." *[Inferred from Reference letter (Dr Markus Markert, Gisma) - review before relying on this]*
+- **Builds client trust:** single point of contact for 30+ client projects who "earned their trust and loyalty". *[Inferred from Reference letter (Sachin Bhatt, 1Systems SaaS) - review before relying on this]*
+- **Well prepared and curious:** "consistently arrived well prepared", "asked thoughtful questions", and explored "beyond the immediate requirements of the curriculum". Highest mark in the module. *[Inferred from Reference letter (Dr Markus Markert, Gisma) - review before relying on this]*
+- **Focused on outcomes, not reports:** "I turn messy data into decisions that move business metrics." *[Inferred from LinkedIn About - review before relying on this]*
 
 ## How You Work Best
-- [ENVIRONMENT_PREFERENCE_1]
-- [ENVIRONMENT_PREFERENCE_2]
-- [ENVIRONMENT_PREFERENCE_3]
+- Names limits and compares against simple baselines in his own work: recent READMEs carry a 'Limits' section and baseline comparisons (persistence, TF-IDF, unimodal). *[Inferred from GitHub READMEs (/expand 2026-11-17) - review before relying on this]*
+- Describes his working style as stakeholder communication, cross-functional coordination, presentations and meeting facilitation. *[Inferred from CV self-description (/expand 2026-11-17) - review before relying on this]*
+- Between data, product, engineering and client teams, translating analysis into recommendations for non-technical stakeholders *[Inferred from LinkedIn About / Reference letter - review before relying on this]*
+- Engaged equally in person and online, so hybrid and remote set-ups suit him: "maintained a high level of engagement regardless of whether he attended in person or online." *[Inferred from Reference letter (Dr Markus Markert) - review before relying on this]*
 
 ## Growth Areas (frame positively in applications)
 - **[AREA_1]:** [HOW_TO_FRAME_IT_POSITIVELY]
